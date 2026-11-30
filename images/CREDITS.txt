@@ -1,0 +1,211 @@
+﻿PHOTO CREDITS (Wikimedia Commons). Photos were cropped, resized and, for backgrounds, darkened or blurred.
+
+scene-opening.webp, kids-hero.webp
+   School children receive a dose of deworming medicine in Dien Bien (8141220553)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:School_children_receive_a_dose_of_deworming_medicine_in_Dien_Bien_(8141220553).jpg
+
+scene-intro.webp, class-smiles.webp
+   School children receive a dose of deworming medicine in Dien Bien (8141251858)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:School_children_receive_a_dose_of_deworming_medicine_in_Dien_Bien_(8141251858).jpg
+
+scene-warmup.webp
+   USAID supports tree planting in Nam Dinh Province (33189971031)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_supports_tree_planting_in_Nam_Dinh_Province_(33189971031).jpg
+
+scene-feelings.webp
+   Vietnam-3356514
+   Author: Quangpraha
+   Licence: CC0
+   Source: https://commons.wikimedia.org/wiki/File:Vietnam-3356514.jpg
+
+scene-vocab.webp, terraces.webp
+   Terraces in Che Cu Nha commune, Mu Cang Chai (Unsplash)
+   Author: Doan Tuan danny_pham93
+   Licence: CC0
+   Source: https://commons.wikimedia.org/wiki/File:Terraces_in_Che_Cu_Nha_commune,_Mu_Cang_Chai_(Unsplash).jpg
+
+scene-listening.webp
+   Ma Pi Leng Pass winding road Ha Giang Vietnam
+   Author: Khánh Hmoong
+   Licence: CC BY 2.0
+   Source: https://commons.wikimedia.org/wiki/File:Ma_Pi_Leng_Pass_winding_road_Ha_Giang_Vietnam.jpg
+
+scene-complete.webp
+   Mountain road at Mã Pí Lèng Pass, Hà Giang Province, Vietnam
+   Author: Khánh Hmoong
+   Licence: CC BY 2.0
+   Source: https://commons.wikimedia.org/wiki/File:Mountain_road_at_M%C3%A3_P%C3%AD_L%C3%A8ng_Pass,_H%C3%A0_Giang_Province,_Vietnam.jpg
+
+scene-answers.webp
+   SÁNG SỚM Ở MÙ CANG CHẢI - panoramio
+   Author: VŨ HÙNG
+   Licence: CC BY-SA 3.0
+   Source: https://commons.wikimedia.org/wiki/File:S%C3%81NG_S%E1%BB%9AM_%E1%BB%9E_M%C3%99_CANG_CH%E1%BA%A2I_-_panoramio.jpg
+
+scene-speaking.webp
+   NKS và thảo nguyên Suôi Thầu
+   Author: NKSTTSSHNVN
+   Licence: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:NKS_v%C3%A0_th%E1%BA%A3o_nguy%C3%AAn_Su%C3%B4i_Th%E1%BA%A7u.jpg
+
+scene-org.webp
+   Expo 2015 - Save the Children pavillon
+   Author: Blackcat
+   Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Expo_2015_-_Save_the_Children_pavillon.jpg
+
+scene-reading.webp, read-kids.webp
+   Save the Children READ program in Bangladesh (33167305380)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(33167305380).jpg
+
+scene-education.webp, teachers-play.webp
+   USAID and EMW support teacher training for young ethnic minority children in Kon Tum, Vietnam (7186058203)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_and_EMW_support_teacher_training_for_young_ethnic_minority_children_in_Kon_Tum,_Vietnam_(7186058203).jpg
+
+scene-opportunity.webp, sapa-path.webp
+   Rice terraces in Sa Pa 11
+   Author: Christophe95
+   Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Sa_Pa_11.jpg
+
+scene-safety.webp
+   Students practice earthquake drill. (10726996365)
+   Author: Department of Foreign Affairs and Trade
+   Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Students_practice_earthquake_drill._(10726996365).jpg
+
+scene-discussion.webp
+   School of Art Discussion (3965109594)
+   Author: JohnRH4
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:School_of_Art_Discussion_(3965109594).jpg
+
+scene-check.webp, read-board.webp
+   Save the Children READ program in Bangladesh (33422109791)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(33422109791).jpg
+
+scene-quiz.webp, class-learning.webp
+   School children receive a dose of deworming medicine in Dien Bien (8141231037)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:School_children_receive_a_dose_of_deworming_medicine_in_Dien_Bien_(8141231037).jpg
+
+scene-summary.webp
+   NKS cover 1
+   Author: NKSTTSSHNVN
+   Licence: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:NKS_cover_1.jpg
+
+plant-trees.webp
+   USAID supports tree planting in Nam Dinh Province (33162477792)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_supports_tree_planting_in_Nam_Dinh_Province_(33162477792).jpg
+
+share-books.webp
+   USAID supports deworming medication for school children in Sa Pa district of Lao Cai province (14218034092)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_supports_deworming_medication_for_school_children_in_Sa_Pa_district_of_Lao_Cai_province_(14218034092).jpg
+
+mountain-trail.webp
+   Lùng Vài, Hà Giang, Vietnam - 3
+   Author: Benjamin Smith
+   Licence: CC BY-SA 4.0
+   Source: https://commons.wikimedia.org/wiki/File:L%C3%B9ng_V%C3%A0i,_H%C3%A0_Giang,_Vietnam_-_3.jpg
+
+first-aid.webp
+   Soldiers conduct first aid training with Latvian high school students (8145300)
+   Author: U.S. Army photo by Capt. H Howey
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:Soldiers_conduct_first_aid_training_with_Latvian_high_school_students_(8145300).jpg
+
+jebb-plaque.webp
+   Eglantyne Jebb 1876-1928 founder of Save The Children Fund Marlborough Town Council plaque
+   Author: Spudgun67
+   Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Eglantyne_Jebb_1876-1928_founder_of_Save_The_Children_Fund_Marlborough_Town_Council_plaque.jpg
+
+read-tablet.webp
+   Save the Children READ program in Bangladesh (24458548151)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(24458548151).jpg
+
+read-mothers.webp
+   Save the Children READ program in Bangladesh (24540877235)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(24540877235).jpg
+
+read-camp.webp
+   Save the Children READ program in Bangladesh (22914392752)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(22914392752).jpg
+
+teachers-tablet.webp
+   Save the Children READ program in Bangladesh (22771220762)
+   Author: Beyond Access
+   Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Save_the_Children_READ_program_in_Bangladesh_(22771220762).jpg
+
+teachers-group.webp
+   USAID and EMW support teacher training for young ethnic minority children in Kon Tum, Vietnam (7371282916)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_and_EMW_support_teacher_training_for_young_ethnic_minority_children_in_Kon_Tum,_Vietnam_(7371282916).jpg
+
+sapa-class.webp
+   USAID supports deworming medication for school children in Sa Pa district of Lao Cai province (14033747719)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_supports_deworming_medication_for_school_children_in_Sa_Pa_district_of_Lao_Cai_province_(14033747719).jpg
+
+sapa-school.webp
+   USAID supports deworming medication for school children in Sa Pa district of Lao Cai province (14220411405)
+   Author: USAID Vietnam
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:USAID_supports_deworming_medication_for_school_children_in_Sa_Pa_district_of_Lao_Cai_province_(14220411405).jpg
+
+girl-flowers.webp
+   PXL 20230910 035616715.PORTRAIT
+   Author: Kazuber
+   Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:PXL_20230910_035616715.PORTRAIT.jpg
+
+drill-desk.webp
+   Students practice earthquake drill. (10727359493)
+   Author: Department of Foreign Affairs and Trade
+   Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Students_practice_earthquake_drill._(10727359493).jpg
+
+drill-class.webp
+   Ben Reese, AusAID Representative watches students practice an earthquake drill. (10676921435)
+   Author: Department of Foreign Affairs and Trade
+   Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Ben_Reese,_AusAID_Representative_watches_students_practice_an_earthquake_drill._(10676921435).jpg
+
+smiles.webp
+   Da Nang Girl's Smile
+   Author: Mark Knobil
+   Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Da_Nang_Girl%27s_Smile.jpg
+
+students.webp
+   An Education Volunteer with his high school students in the Philippines
+   Author: Peace Corps
+   Licence: public domain
+   Source: https://commons.wikimedia.org/wiki/File:An_Education_Volunteer_with_his_high_school_students_in_the_Philippines.jpg
