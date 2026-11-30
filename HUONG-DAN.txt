@@ -1,0 +1,69 @@
+﻿HƯỚNG DẪN SỬ DỤNG — FOR A BETTER COMMUNITY
+Tiếng Anh 10 Global Success · Unit 4 · Communication and Culture / CLIL (SGK trang 49–50)
+
+
+1. MỞ BÀI
+   Mở index.html bằng Chrome hoặc Edge, bấm F để phóng toàn màn hình.
+   Không cần mạng. Có mạng thì 4 ảnh lấy từ trang báo sẽ hiện, mất mạng thì ảnh trong thư mục images tự thay.
+   Khi chép sang máy khác hoặc đưa lên GitHub Pages, hãy chép CẢ THƯ MỤC:
+
+   index.html            bài trình chiếu (24 slide)
+   Starlight.mp3         nhạc nền
+   nghetienganh.wav      file nghe gốc (dự phòng)
+   audio\                file nghe đầy đủ và 4 đoạn đã cắt cho 4 câu
+   images\               ảnh và nền, kèm CREDITS.txt ghi tác giả và giấy phép
+
+
+2. PHÍM TẮT
+   → hoặc Space, PageDown    sang slide sau (bút trình chiếu dùng được)
+   ← hoặc PageUp             về slide trước
+   Home / End                về đầu bài / đến slide cuối
+   F   toàn màn hình         M   danh sách slide
+   N   lời dẫn tiếng Anh     A   Audio Studio
+   Esc đóng cửa sổ đang mở
+
+
+3. ÂM THANH CỦA TỪNG CÂU (slide 8)
+   Câu 1   audio\unit4_p49_q1.wav   đáp án C. Cheerful
+   Câu 2   audio\unit4_p49_q2.wav   đáp án D. Confused
+   Câu 3   audio\unit4_p49_q3.wav   đáp án B. Worried
+   Câu 4   audio\unit4_p49_q4.wav   đáp án A. Excited
+
+   Cách 1 — Thay file: đặt file mới vào thư mục audio với đúng tên trên.
+   Cách 2 — Đổi tên hoặc đường dẫn: mở index.html bằng Notepad, sửa khối "AUDIO CONFIG" ngay đầu file.
+   Cách 3 — Dùng Audio Studio (mục 4), không cần sửa file nào.
+
+   Nếu một câu thiếu file riêng, bài tự phát đúng đoạn đó trong file nghe đầy đủ.
+   Nếu không có file nào, nút loa báo rõ là chưa có âm thanh.
+
+
+4. AUDIO STUDIO — CẮT FILE NGHE (phím A, hoặc nút AUDIO ở góc trên)
+   a) File nghe đi kèm được nạp sẵn. Muốn dùng file khác: "Choose recording" hoặc kéo thả MP3/WAV/OGG/M4A vào cửa sổ.
+   b) Chọn câu Q1–Q4. Kéo hai mép màu trên sóng âm, hoặc gõ thời gian vào ô Start / End,
+      hoặc đưa vạch trắng tới chỗ cần rồi bấm "Set". Lăn chuột để phóng to, giữ Shift để dời ngang.
+   c) "Preview": nghe thử đúng đoạn đã cắt.
+   d) "Confirm & save": lưu. Nút loa của câu đó phát đoạn mới ngay.
+   e) "Export WAV" / "Export all WAV": tải file WAV về máy.
+   f) "Use a file": gắn một file âm thanh bên ngoài cho câu đó.
+   g) "Restore default": quay về file trong thư mục audio.
+
+   LƯU Ý: đoạn đã lưu nằm trong trình duyệt của máy này. Muốn mang sang máy khác,
+   bấm "Export all WAV" rồi chép 4 file vào thư mục audio.
+
+   Nếu thay hẳn file nghe gốc: đặt file mới vào thư mục audio, sửa tên ở "AUDIO CONFIG".
+   Khi mở bài bằng cách bấm đúp index.html, trình duyệt không cho Studio tự đọc file mới,
+   nên hãy bấm "Choose recording" và chọn file đó một lần.
+
+
+5. FILE NGHE ĐÁP ÁN (khung LISTENING ANSWER KEY, slide 8)
+   Bấm "Choose Answer Audio" hoặc kéo thả file vào khung. Muốn có sẵn mỗi lần mở bài,
+   đặt file vào thư mục audio rồi ghi đường dẫn vào dòng answerKey trong "AUDIO CONFIG".
+
+
+6. KẾT BÀI GIÁNG SINH
+   Slide 23: trả lời đúng 4 câu ở slide 17 và 4 câu ở slide 19 để mở phim Grand Finale.
+   Slide 24: bấm hộp quà để mở bất ngờ.
+
+
+7. KHI CẦN QUAY LẠI BẢN CŨ
+   Bản trước khi nâng cấp nằm ở D:\themalaihay-backup
